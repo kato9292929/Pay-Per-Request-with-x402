@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "phuryn": {
+      "source": {
+        "source": "github",
+        "repo": "phuryn/pm-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "pm-skills@phuryn": true
+  }
+}
