@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "messari": {
+      "source": "messari/skills",
+      "sourceType": "github",
+      "computedHash": "5d997d5290ea736c8dbc4a076f636367de3763f3cd459d050187afc9dc9a4a7b"
+    }
+  }
+}
